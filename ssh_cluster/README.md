@@ -84,7 +84,7 @@ A robust implementation of Twin Delayed DDPG (TD3) for the CityLearn environment
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/CityLearnRL-Bioinformatica.git
+   git clone https://github.com/djacoo/CityLearnRL-Bioinformatica.git
    cd CityLearnRL-Bioinformatica/ssh_cluster
    ```
 
