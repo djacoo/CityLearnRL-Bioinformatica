@@ -1,13 +1,13 @@
 #!/bin/bash
-# sync_to_cluster.sh
+# Usage: REMOTE_USER=name REMOTE_HOST=address ./sync.sh
 
 # Configuration
-REMOTE_USER="jacopoparretti"
-REMOTE_HOST="157.27.31.122"
-REMOTE_PATH="~/ssh_cluster"  # Adjust this to your remote path
+REMOTE_USER="${REMOTE_USER:?set REMOTE_USER}"
+REMOTE_HOST="${REMOTE_HOST:?set REMOTE_HOST}"
+REMOTE_PATH="${REMOTE_PATH:-~/ssh_cluster}"
 
-# Local path (adjust if needed)
-LOCAL_PATH="/Users/jacopo/Desktop/CityLearnRL-Bioinformatica/ssh_cluster/"
+# Local path
+LOCAL_PATH="$(cd "$(dirname "$0")" && pwd)/"
 
 # Rsync command
 rsync -avz --progress \
